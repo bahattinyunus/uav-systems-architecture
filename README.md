@@ -167,3 +167,7 @@ Bu repo [MIT Lisansı](LICENSE) altındadır. Bilgiyi özgürce paylaşın, atö
 | **[`scripts/sitl_quickstart.sh`](scripts/sitl_quickstart.sh)** | Simülasyon ortamını (SITL) hızlıca başlatan otomasyon betiği. |
 | **[`src/gnc/pid_controller.hpp`](src/gnc/pid_controller.hpp)** | Endüstriyel sınıf PID algoritmasının detaylı ve açıklamalı kaynak kodu. |
 | **[`CONTRIBUTING.md`](CONTRIBUTING.md)** | Açık kaynak topluluğuna katkı sağlama ve kod yazım standartları rehberi. |
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
