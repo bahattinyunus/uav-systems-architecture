@@ -168,6 +168,14 @@ Bu repo [MIT Lisansı](LICENSE) altındadır. Bilgiyi özgürce paylaşın, atö
 | **[`src/gnc/pid_controller.hpp`](src/gnc/pid_controller.hpp)** | Endüstriyel sınıf PID algoritmasının detaylı ve açıklamalı kaynak kodu. |
 | **[`CONTRIBUTING.md`](CONTRIBUTING.md)** | Açık kaynak topluluğuna katkı sağlama ve kod yazım standartları rehberi. |
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AEROSPACE%20%26%20DEFENSE-0B3D91?style=for-the-badge" alt="Aerospace & Defense" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
